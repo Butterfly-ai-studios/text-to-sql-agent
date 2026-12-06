@@ -1,3 +1,5 @@
+![Ask Your Database](banner.png)
+
 # text-to-sql-agent
 
 **Ask a database questions in plain English — the generated SQL is shown, safety-checked, and only ever allowed to read.**
